@@ -31,3 +31,7 @@ graphify-out/
 # ignore large files
 *.csv
 *.parquet
+
+# Ignore data files
+_*
+.graphifyignore
