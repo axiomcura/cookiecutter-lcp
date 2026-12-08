@@ -1,0 +1,78 @@
+/* Colours and fonts come from palette.css (generated from nanocell_palette.py). */
+html { font-variant-numeric: lining-nums; }
+#progress { position: fixed; inset: 0 0 auto 0; z-index: 40; height: 3px; background: var(--nc-gradient-button); transform: scaleX(0); transform-origin: left; transition: transform .1s linear; }
+.logo { width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--nc-gradient-footer); box-shadow: inset 0 0 0 5px rgb(255 255 255 / .35); }
+#footer { background: var(--nc-gradient-footer); }
+
+.nav-link { display: block; border-radius: .6rem; padding: .4rem .75rem; font-size: .93rem; font-weight: 500; transition: background .2s, color .2s, transform .2s; }
+.nav-link:hover { background: rgb(0 0 0 / .05); transform: translateX(3px); }
+.nav-link[aria-current="page"] { background: var(--nc-gradient-button); color: #fff; font-weight: 700; box-shadow: 0 6px 16px -8px var(--nc-burgundy); }
+
+#toc a { display: block; border-left: 2px solid rgb(0 0 0 / .08); padding: .25rem .75rem; line-height: 1.35; transition: border-color .25s, color .25s; }
+#toc a.h3 { padding-left: 1.5rem; font-size: .8rem; }
+#toc a:hover { color: var(--nc-burnt-orange); }
+#toc a.active { border-color: var(--nc-burnt-orange); color: var(--nc-burgundy); font-weight: 700; }
+
+/* Markdown */
+.doc { line-height: 1.7; overflow-wrap: break-word; }
+.doc h1, .doc h2, .doc h3, .doc h4 { font-family: var(--nc-font-heading); line-height: 1.25; scroll-margin-top: 5rem; }
+.doc h1 { font-size: 2.1rem; color: var(--nc-burgundy); margin-bottom: 1rem; }
+.doc h2 { font-size: 1.45rem; color: var(--nc-burgundy); margin: 2.5rem 0 .9rem; padding-bottom: .4rem; border-bottom: 2px solid rgb(219 97 43 / .25); }
+.doc h3 { font-size: 1.12rem; margin: 1.9rem 0 .6rem; }
+.doc h4 { font-size: 1rem; margin: 1.3rem 0 .4rem; }
+.doc p, .doc ul, .doc ol, .doc .table-wrap, .doc pre, .doc blockquote { margin-bottom: 1rem; }
+.doc ul { list-style: disc; padding-left: 1.4rem; }
+.doc ol { list-style: decimal; padding-left: 1.4rem; }
+.doc li::marker { color: var(--nc-burnt-orange); }
+.doc a { color: var(--nc-burgundy); font-weight: 600; text-decoration: underline; text-decoration-color: var(--nc-amber-orange); text-underline-offset: 3px; }
+.doc a:hover { color: var(--nc-burnt-orange); }
+.doc code { font-size: .86em; background: var(--nc-off-white); border: 1px solid rgb(0 0 0 / .07); border-radius: .35rem; padding: .05rem .3rem; }
+.doc pre { position: relative; overflow-x: auto; background: var(--nc-near-black); color: var(--nc-off-white); border-radius: .9rem; padding: 1rem 1.2rem; font-size: .85rem; line-height: 1.6; }
+.doc pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+.copy { position: absolute; top: .5rem; right: .5rem; border-radius: .4rem; background: rgb(255 255 255 / .14); padding: .1rem .6rem; font-size: .72rem; cursor: pointer; opacity: 0; transition: opacity .2s, background .2s; }
+.doc pre:hover .copy, .copy:focus-visible { opacity: 1; }
+.copy:hover { background: var(--nc-burnt-orange); }
+@media (hover: none) { .copy { opacity: 1; } }
+.doc .table-wrap { overflow-x: auto; border: 1px solid rgb(0 0 0 / .08); border-radius: .9rem; }
+.doc table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.doc th { background: var(--nc-off-white); text-align: left; font-weight: 700; }
+.doc th, .doc td { padding: .55rem .8rem; vertical-align: top; border-bottom: 1px solid rgb(0 0 0 / .06); }
+.doc tbody tr { transition: background .2s; }
+.doc tbody tr:hover { background: rgb(235 139 35 / .08); }
+/* A blockquote is a callout, used for "In plain words" and warnings. */
+.doc blockquote { border-left: 4px solid var(--nc-amber-orange); background: rgb(235 139 35 / .09); border-radius: 0 .8rem .8rem 0; padding: .8rem 1.1rem; }
+.doc blockquote p:last-child { margin-bottom: 0; }
+.doc img { max-width: 100%; border-radius: .9rem; }
+
+/* Start page: gradient title block; its first list becomes cards. */
+.doc.home h1 { color: #fff; font-size: 2.6rem; padding: 3rem 2rem; border-radius: 1.5rem; background: linear-gradient(90deg, rgb(60 5 12 / .4), transparent), var(--nc-gradient-footer); text-shadow: 0 2px 12px rgb(0 0 0 / .3); }
+.doc.home h1 + p { font-size: 1.15rem; }
+.doc.home h1 ~ ul:first-of-type { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
+.doc.home h1 ~ ul:first-of-type li { border: 1px solid rgb(0 0 0 / .08); border-top: 4px solid var(--nc-amber-orange); border-radius: 1rem; padding: 1rem 1.2rem; transition: transform .25s ease, box-shadow .25s ease, border-color .25s; }
+.doc.home h1 ~ ul:first-of-type li:hover { transform: translateY(-4px); box-shadow: 0 16px 30px -18px var(--nc-burgundy); border-top-color: var(--nc-burgundy); }
+
+.pager-card { display: block; border: 1px solid rgb(0 0 0 / .08); border-radius: 1rem; padding: .9rem 1.2rem; transition: transform .25s, box-shadow .25s, border-color .25s; }
+.pager-card:hover { transform: translateY(-3px); border-color: var(--nc-burnt-orange); box-shadow: 0 14px 28px -20px var(--nc-burgundy); }
+.pager-card span { display: block; font-size: .78rem; color: rgb(33 37 41 / .55); }
+.pager-card strong { color: var(--nc-burgundy); }
+
+.hit { display: block; border-radius: .7rem; padding: .6rem .8rem; }
+.hit:hover, .hit:focus { background: rgb(235 139 35 / .12); }
+.hit small { display: block; color: var(--nc-burnt-orange); font-weight: 700; }
+.hit span { display: block; font-size: .83rem; color: rgb(33 37 41 / .6); }
+
+:focus-visible { outline: 3px solid var(--nc-amber-orange); outline-offset: 2px; }
+.enter { animation: enter .45s cubic-bezier(.22, 1, .36, 1); }
+@keyframes enter { from { opacity: 0; transform: translateY(14px); } }
+#search[open] { animation: enter .25s cubic-bezier(.22, 1, .36, 1); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+@media print {
+  header, #sidebar, aside, #pager, #progress, .copy { display: none !important; }
+}
+
+/* Language switcher */
+.lang-link { padding: .5rem .65rem; color: color-mix(in srgb, var(--nc-near-black) 60%, transparent); transition: background-color .2s, color .2s; }
+.lang-link:hover { background: var(--nc-off-white); }
+.lang-link[aria-current] { background: var(--nc-burgundy); color: #fff; }

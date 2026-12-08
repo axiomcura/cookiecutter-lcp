@@ -1,0 +1,16 @@
+:root {
+  --nc-burgundy: #861525;
+  --nc-burnt-orange: #DB612B;
+  --nc-amber-orange: #EB8B23;
+  --nc-brick-red: #D44F46;
+  --nc-coral-orange: #F87645;
+  --nc-white: #FFFFFF;
+  --nc-off-white: #F8F9FA;
+  --nc-black: #000000;
+  --nc-near-black: #212529;
+  --nc-mid-gray: #A5A5A5;
+  --nc-gradient-footer: linear-gradient(293.22deg, #861525 -7.01%, #DB612B 36.74%, #EB8B23 116.72%);
+  --nc-gradient-button: linear-gradient(to left top, #EB8B23, #D44F46);
+  --nc-font-heading: 'Russo One', sans-serif;
+  --nc-font-body: 'Raleway', sans-serif;
+}

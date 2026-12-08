@@ -13,7 +13,7 @@
 This repository serves as the **main umbrella** for your MSc/PhD project.  
 It centralizes all **experiments, metadata, pipelines, and analyses** performed throughout your research.
 
-Each experiment has its own folder (e.g., `2025_06_28_Huh7_NPPS_24h`), created following the [cookiecutter-lcp](https://github.com/NanoCellLab/cookiecutter-lcp) structure.
+Each experiment has its own folder (e.g., `2025_06_28_Huh7_NPPS_24h`), created following the [cookiecutter-lcp](https://github.com/labnanocell/cookiecutter-lcp) structure.
 
 > 💡 **Note:** only **light files** (scripts, metadata, notebooks) should be versioned here.  
 > **Raw microscopy images and heavy files** must be stored in [REDU (Unicamp)](https://redu.unicamp.br) or another institutional repository.
@@ -143,5 +143,5 @@ the build configuration available if Pixi needs to rebuild Harmony.
 
 ## 🧠 Final note
 
-This repository was created using the **[cookiecutter-lcp](https://github.com/NanoCellLab/cookiecutter-lcp)** template, developed to ensure consistent and reproducible organization of image-based phenotypic profiling projects.  
+This repository was created using the **[cookiecutter-lcp](https://github.com/labnanocell/cookiecutter-lcp)** template, developed to ensure consistent and reproducible organization of image-based phenotypic profiling projects.  
 Keep your repository updated and document every experiment clearly.

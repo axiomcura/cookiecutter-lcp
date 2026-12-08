@@ -13,7 +13,7 @@
 Este repositório funciona como o **guarda-chuva principal** do seu projeto de mestrado ou doutorado.  
 Ele centraliza todos os **experimentos, metadados, pipelines e análises** realizadas ao longo da pesquisa.
 
-Cada experimento tem sua própria pasta (por exemplo, `2025_06_28_Huh7_NPPS_24h`), criada automaticamente seguindo o modelo [cookiecutter-lcp](https://github.com/NanoCellLab/cookiecutter-lcp).
+Cada experimento tem sua própria pasta (por exemplo, `2025_06_28_Huh7_NPPS_24h`), criada automaticamente seguindo o modelo [cookiecutter-lcp](https://github.com/labnanocell/cookiecutter-lcp).
 
 > 💡 **Atenção:** apenas **arquivos leves** (scripts, metadados, notebooks) devem ser versionados aqui.  
 > **Imagens brutas e arquivos pesados** devem ser armazenados no [REDU (Unicamp)](https://redu.unicamp.br) ou outro repositório institucional.
@@ -169,5 +169,5 @@ a configuração caso o Pixi precise reconstruir o Harmony.
 
 ## 🧠 Observação final
 
-Este repositório foi criado a partir do template **[cookiecutter-lcp](https://github.com/NanoCellLab/cookiecutter-lcp)**, desenvolvido para padronizar e garantir reprodutibilidade em projetos de fenotipagem baseada em imagem.  
+Este repositório foi criado a partir do template **[cookiecutter-lcp](https://github.com/labnanocell/cookiecutter-lcp)**, desenvolvido para padronizar e garantir reprodutibilidade em projetos de fenotipagem baseada em imagem.  
 Mantenha o repositório atualizado e documente cada experimento de forma clara.

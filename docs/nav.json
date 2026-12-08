@@ -1,0 +1,157 @@
+{
+  "languages": [
+    "pt-BR",
+    "en-US"
+  ],
+  "title": "LiveCellPainting pipeline",
+  "footer": {
+    "pt-BR": "LiveCellPainting pipeline · documentação",
+    "en-US": "LiveCellPainting pipeline · documentation"
+  },
+  "logo": {
+    "src": "media/Nano-cell-logo.png",
+    "alt": "Nano-Cell Interactions Lab",
+    "url": {
+      "pt-BR": "https://www.nanocell.com.br/",
+      "en-US": "https://www.nanocell.com.br/?lan=en"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "pt-BR": "Comece aqui",
+        "en-US": "Start here"
+      },
+      "pages": [
+        {
+          "id": "index",
+          "title": {
+            "pt-BR": "Início",
+            "en-US": "Welcome"
+          }
+        },
+        {
+          "id": "quickstart",
+          "title": {
+            "pt-BR": "Primeiros passos",
+            "en-US": "Quickstart"
+          }
+        },
+        {
+          "id": "prepare-data",
+          "title": {
+            "pt-BR": "Prepare seus dados",
+            "en-US": "Prepare your data"
+          }
+        },
+        {
+          "id": "reading-results",
+          "title": {
+            "pt-BR": "Como ler os resultados",
+            "en-US": "How to read results"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt-BR": "Etapas do pipeline, em ordem de execução",
+        "en-US": "Pipeline steps, in run order"
+      },
+      "pages": [
+        {
+          "id": "convert",
+          "title": {
+            "pt-BR": "1 · Conversão (00)",
+            "en-US": "1 · Convert (00)"
+          }
+        },
+        {
+          "id": "data-qc",
+          "title": {
+            "pt-BR": "2 · Controle de qualidade (01)",
+            "en-US": "2 · Data QC (01)"
+          }
+        },
+        {
+          "id": "samples",
+          "title": {
+            "pt-BR": "3 · Reunião das amostras (04)",
+            "en-US": "3 · Samples retrieval (04)"
+          }
+        },
+        {
+          "id": "profiles",
+          "title": {
+            "pt-BR": "4 · Perfis por poço (02)",
+            "en-US": "4 · Well profiles (02)"
+          }
+        },
+        {
+          "id": "quality",
+          "title": {
+            "pt-BR": "5 · Avaliação de qualidade (03)",
+            "en-US": "5 · Quality gate (03)"
+          }
+        },
+        {
+          "id": "phenotypes",
+          "title": {
+            "pt-BR": "6 · Perfilamento fenotípico (05)",
+            "en-US": "6 · Phenotypic profiling (05)"
+          }
+        },
+        {
+          "id": "fingerprints",
+          "title": {
+            "pt-BR": "7 · Assinaturas fenotípicas (06)",
+            "en-US": "7 · Fingerprints (06)"
+          }
+        },
+        {
+          "id": "single-cell",
+          "title": {
+            "pt-BR": "8 · Célula única (07)",
+            "en-US": "8 · Single cells (07)"
+          }
+        },
+        {
+          "id": "extras",
+          "title": {
+            "pt-BR": "Notebooks opcionais",
+            "en-US": "Optional notebooks"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt-BR": "Consulta",
+        "en-US": "Look it up"
+      },
+      "pages": [
+        {
+          "id": "measurements",
+          "title": {
+            "pt-BR": "Medições celulares",
+            "en-US": "Cell measurements"
+          }
+        },
+        {
+          "id": "metrics-index",
+          "title": {
+            "pt-BR": "Métricas e verificações",
+            "en-US": "All metrics and checks"
+          }
+        },
+        {
+          "id": "glossary",
+          "title": {
+            "pt-BR": "Glossário",
+            "en-US": "Glossary"
+          }
+        }
+      ]
+    }
+  ]
+}

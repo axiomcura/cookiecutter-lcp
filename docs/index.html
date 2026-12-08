@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documentação</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23DB612B'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&family=Russo+One&display=swap">
+  <link rel="stylesheet" href="assets/palette.css">
+  <!-- shortcut: Tailwind compiles in the browser, switch to the Tailwind CLI if first paint gets slow -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11/dist/index.global.js"
+          integrity="sha384-XXN6/S6yXj8EpXnBTw3JGR9ZM+hixGxFCLYn0FHtg9cWh0ziKmAgTPEhecbCDOmj" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"
+          integrity="sha384-948ahk4ZmxYVYOc+rxN1H2gM1EJ2Duhp7uHtZ4WSLkV4Vtx5MUqnV+l7u9B+jFv+" crossorigin="anonymous"></script>
+  <style type="text/tailwindcss">
+    @theme inline {
+      --color-burgundy: var(--nc-burgundy);
+      --color-burnt: var(--nc-burnt-orange);
+      --color-amber: var(--nc-amber-orange);
+      --color-brick: var(--nc-brick-red);
+      --color-coral: var(--nc-coral-orange);
+      --color-paper: var(--nc-off-white);
+      --color-ink: var(--nc-near-black);
+      --font-heading: var(--nc-font-heading);
+      --font-body: var(--nc-font-body);
+    }
+  </style>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body class="bg-white text-ink font-body antialiased">
+  <a href="#content" id="skip" class="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:bg-white focus:p-3" data-text="skip">Pular para o conteúdo</a>
+  <div id="progress" aria-hidden="true"></div>
+
+  <header class="sticky top-0 z-30 flex h-16 items-center gap-2 border-b border-black/5 bg-paper/90 px-3 backdrop-blur sm:gap-3 sm:px-4 lg:px-8">
+    <button id="menu" class="rounded-lg p-2 text-xl hover:bg-black/5 lg:hidden" aria-label="Abrir o menu" data-label="menu" aria-expanded="false" aria-controls="sidebar">☰</button>
+    <a href="#/" class="flex items-center gap-2 font-heading text-base leading-tight text-burgundy sm:text-lg">
+      <img class="site-logo h-7 w-auto sm:h-10" hidden><span class="logo" aria-hidden="true"></span><span id="brand"></span>
+    </a>
+    <button id="search-open" aria-label="Buscar" data-label="search" class="ml-auto flex items-center gap-3 rounded-full border border-black/10 bg-white px-3 py-2 text-sm text-ink/60 shadow-sm transition hover:border-burnt hover:shadow-md sm:px-4">
+      <svg class="size-4 sm:hidden" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="m11 11 4 4"/></svg>
+      <span class="hidden sm:inline"><span data-text="search">Buscar</span><span class="hidden md:inline" data-text="searchMore"> na documentação</span></span><kbd class="hidden rounded bg-paper px-1.5 text-xs lg:inline">Ctrl / ⌘ K</kbd>
+    </button>
+    <nav id="langs" aria-label="Idioma" data-label="language" class="flex shrink-0 overflow-hidden rounded-full border border-black/10 bg-white text-xs font-bold"></nav>
+  </header>
+
+  <div id="shade" class="fixed inset-0 top-16 z-10 bg-black/40 opacity-0 pointer-events-none transition-opacity duration-300 lg:hidden"></div>
+  <div class="mx-auto flex max-w-[90rem]">
+    <nav id="sidebar" aria-label="Páginas da documentação" data-label="sidebar"
+         class="fixed bottom-0 left-0 top-16 z-20 w-72 -translate-x-full overflow-y-auto border-r border-black/5 bg-paper px-4 py-6 transition-transform duration-300 ease-out lg:sticky lg:h-[calc(100vh-4rem)] lg:shrink-0 lg:translate-x-0"></nav>
+
+    <main id="content" class="min-w-0 flex-1 px-5 py-8 lg:px-12" tabindex="-1">
+      <p id="crumbs" class="mx-auto mb-4 max-w-3xl text-sm font-semibold uppercase tracking-wide text-burnt"></p>
+      <article id="doc" class="doc mx-auto max-w-3xl" aria-live="polite">Carregando…</article>
+      <div id="pager" class="mx-auto mt-12 grid max-w-3xl gap-4 sm:grid-cols-2"></div>
+      <footer id="footer" class="mx-auto mt-12 flex max-w-3xl flex-wrap items-center gap-4 rounded-2xl px-6 py-5 text-sm font-semibold text-white">
+        <a id="lab" target="_blank" rel="noopener" hidden class="rounded-xl bg-white px-3 py-2 transition hover:-translate-y-0.5 hover:shadow-lg"><img class="site-logo h-8 w-auto"></a>
+        <span id="footer-text"></span>
+      </footer>
+    </main>
+
+    <aside class="sticky top-16 hidden h-[calc(100vh-4rem)] w-64 shrink-0 overflow-y-auto py-8 pr-6 xl:block">
+      <p class="mb-3 text-xs font-bold uppercase tracking-wider text-ink/50" data-text="toc">Nesta página</p>
+      <ul id="toc" class="text-sm"></ul>
+    </aside>
+  </div>
+
+  <dialog id="search" aria-label="Buscar na documentação" data-label="searchDialog" class="mx-auto mt-24 w-[min(40rem,92vw)] rounded-2xl bg-white p-0 shadow-2xl backdrop:bg-black/40 backdrop:backdrop-blur-sm">
+    <input id="query" type="search" autocomplete="off" aria-label="Termos de busca" data-label="terms"
+           class="w-full border-b border-black/10 px-5 py-4 text-lg outline-none">
+    <ul id="results" class="max-h-[60vh] overflow-y-auto p-2"></ul>
+  </dialog>
+</body>
+</html>
